@@ -22,7 +22,7 @@ export async function onRequest(context) {
   const driveURL = `https://www.googleapis.com/drive/v3/files/${encodeURIComponent(fileID)}?alt=media&key=${apiKey}`;
   const resp = await fetch(driveURL, {
     headers: range ? { "Range": range } : {},
-    cf: { cacheEverything: true, cacheTtl: 86400 }
+    cf: { cacheEverything: true, cacheTtl: 2592000 }
   });
 
   // Headers
